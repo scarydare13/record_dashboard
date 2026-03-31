@@ -290,10 +290,11 @@ body {
 }
 .stats-row::-webkit-scrollbar { height: 4px; }
 .stat-card {
-  flex: 1; min-width: 170px;
+  flex: 1; min-width: 190px;
   display: flex; align-items: center; gap: 16px;
   padding: 16px 20px;
-  height: 84px; /* forces equal height */
+  min-height: 90px;
+  height: auto;
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--r3);
@@ -304,10 +305,10 @@ body {
 .stat-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--border-hi); }
 .stat-card.selected { border-color: var(--primary); background: var(--primary-subtle); box-shadow: 0 4px 12px var(--primary-glow); }
 
-.stat-icon { font-size: 28px; flex-shrink: 0; }
-.stat-info { display: flex; flex-direction: column; flex: 1; min-width: 0; }
-.stat-name { font-size: 11px; font-weight: 700; color: var(--txt-sec); text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.stat-num { font-size: 24px; font-weight: 800; color: var(--txt-main); line-height: 1.1; margin-top: 2px; }
+.stat-icon { font-size: 32px; flex-shrink: 0; }
+.stat-info { display: flex; flex-direction: column; flex: 1; min-width: 0; justify-content: center; }
+.stat-name { font-size: 11px; font-weight: 700; color: var(--txt-sec); text-transform: uppercase; letter-spacing: 0.05em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; white-space: normal; line-height: 1.3; }
+.stat-num { font-size: 24px; font-weight: 800; color: var(--txt-main); line-height: 1.1; margin-top: 4px; }
 .stat-card.selected .stat-num { color: var(--primary); }
 
 /* ── TABLE ACTIONS & FILTER TABS ─────────────────────────────────── */
