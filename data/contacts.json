@@ -1,0 +1,224 @@
+{
+  "categories": [
+    {
+      "id": "fire_station",
+      "name": "Fire Station",
+      "icon": "🔥",
+      "subcategories": [
+        {
+          "id": "villupuram_region",
+          "name": "Villupuram Region",
+          "contacts": [
+            { "id": 1, "name": "Villupuram Fire Station", "office_name": "Villupuram FS", "number": "0416-2222101", "alt_number": "9445086452", "email": "fsvillupuram@tnfb.gov.in", "type": "Office" },
+            { "id": 2, "name": "Cuddalore Fire Station", "office_name": "Cuddalore FS", "number": "04142-220101", "alt_number": "9445086453", "email": "fscuddalore@tnfb.gov.in", "type": "Office" },
+            { "id": 3, "name": "Kallakurichi Fire Station", "office_name": "Kallakurichi FS", "number": "04151-222231", "alt_number": "9445086454", "email": "fskallakirichi@tnfb.gov.in", "type": "Office" },
+            { "id": 4, "name": "Tindivanam Fire Station", "office_name": "Tindivanam FS", "number": "04147-252101", "alt_number": "9445086455", "email": "fstindivanam@tnfb.gov.in", "type": "Office" }
+          ]
+        },
+        {
+          "id": "central_region",
+          "name": "Central Region",
+          "contacts": [
+            { "id": 5, "name": "Chennai Central Fire Station", "office_name": "Chennai Central FS", "number": "044-25354101", "alt_number": "9445086460", "email": "fschennai@tnfb.gov.in", "type": "Office" },
+            { "id": 6, "name": "Tiruvallur Fire Station", "office_name": "Tiruvallur FS", "number": "044-27664101", "alt_number": "9445086461", "email": "fstiruvallur@tnfb.gov.in", "type": "Office" },
+            { "id": 7, "name": "Kancheepuram Fire Station", "office_name": "Kancheepuram FS", "number": "044-27264101", "alt_number": "9445086462", "email": "fskanchi@tnfb.gov.in", "type": "Office" }
+          ]
+        },
+        {
+          "id": "northern_region",
+          "name": "Northern Region",
+          "contacts": [
+            { "id": 8, "name": "Vellore Fire Station", "office_name": "Vellore FS", "number": "0416-2222201", "alt_number": "9445086470", "email": "fsvellore@tnfb.gov.in", "type": "Office" },
+            { "id": 9, "name": "Tirupattur Fire Station", "office_name": "Tirupattur FS", "number": "04179-222201", "alt_number": "9445086471", "email": "fstirupattur@tnfb.gov.in", "type": "Office" },
+            { "id": 10, "name": "Ranipet Fire Station", "office_name": "Ranipet FS", "number": "04172-255201", "alt_number": "9445086472", "email": "fsranipet@tnfb.gov.in", "type": "Office" }
+          ]
+        },
+        {
+          "id": "northwestern_region",
+          "name": "Northwestern Region",
+          "contacts": [
+            { "id": 11, "name": "Krishnagiri Fire Station", "office_name": "Krishnagiri FS", "number": "04343-237201", "alt_number": "9445086480", "email": "fskrishnagiri@tnfb.gov.in", "type": "Office" },
+            { "id": 12, "name": "Dharmapuri Fire Station", "office_name": "Dharmapuri FS", "number": "04342-265201", "alt_number": "9445086481", "email": "fsdharmapuri@tnfb.gov.in", "type": "Office" }
+          ]
+        },
+        {
+          "id": "salem_region",
+          "name": "Salem Region",
+          "contacts": [
+            { "id": 13, "name": "Salem Fire Station", "office_name": "Salem FS", "number": "0427-2445101", "alt_number": "9445086490", "email": "fssalem@tnfb.gov.in", "type": "Office" },
+            { "id": 14, "name": "Namakkal Fire Station", "office_name": "Namakkal FS", "number": "04286-278101", "alt_number": "9445086491", "email": "fsnamakkal@tnfb.gov.in", "type": "Office" },
+            { "id": 15, "name": "Erode Fire Station", "office_name": "Erode FS", "number": "0424-2250101", "alt_number": "9445086492", "email": "fserode@tnfb.gov.in", "type": "Office" }
+          ]
+        },
+        {
+          "id": "southern_region",
+          "name": "Southern Region",
+          "contacts": [
+            { "id": 16, "name": "Madurai Fire Station", "office_name": "Madurai FS", "number": "0452-2531101", "alt_number": "9445086500", "email": "fsmadurai@tnfb.gov.in", "type": "Office" },
+            { "id": 17, "name": "Theni Fire Station", "office_name": "Theni FS", "number": "04546-252101", "alt_number": "9445086501", "email": "fstheni@tnfb.gov.in", "type": "Office" },
+            { "id": 18, "name": "Virudhunagar Fire Station", "office_name": "Virudhunagar FS", "number": "04562-243101", "alt_number": "9445086502", "email": "fsvirudhunagar@tnfb.gov.in", "type": "Office" }
+          ]
+        },
+        {
+          "id": "tirunelveli_region",
+          "name": "Tirunelveli Region",
+          "contacts": [
+            { "id": 19, "name": "Tirunelveli Fire Station", "office_name": "Tirunelveli FS", "number": "0462-2501101", "alt_number": "9445086510", "email": "fstirunelveli@tnfb.gov.in", "type": "Office" },
+            { "id": 20, "name": "Thoothukudi Fire Station", "office_name": "Thoothukudi FS", "number": "0461-2321101", "alt_number": "9445086511", "email": "fsthoothukudi@tnfb.gov.in", "type": "Office" },
+            { "id": 21, "name": "Tenkasi Fire Station", "office_name": "Tenkasi FS", "number": "04633-272101", "alt_number": "9445086512", "email": "fstenkasi@tnfb.gov.in", "type": "Office" }
+          ]
+        },
+        {
+          "id": "western_region",
+          "name": "Western Region",
+          "contacts": [
+            { "id": 22, "name": "Coimbatore Fire Station", "office_name": "Coimbatore FS", "number": "0422-2302101", "alt_number": "9445086520", "email": "fscoimbatore@tnfb.gov.in", "type": "Office" },
+            { "id": 23, "name": "Tiruppur Fire Station", "office_name": "Tiruppur FS", "number": "0421-2214101", "alt_number": "9445086521", "email": "fstiruppur@tnfb.gov.in", "type": "Office" },
+            { "id": 24, "name": "The Nilgiris Fire Station", "office_name": "Nilgiris FS", "number": "0423-2443101", "alt_number": "9445086522", "email": "fsnilgiris@tnfb.gov.in", "type": "Office" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "police_officials",
+      "name": "Police Officials",
+      "icon": "👮",
+      "subcategories": [
+        {
+          "id": "dgp_office",
+          "name": "DGP Office",
+          "contacts": [
+            { "id": 100, "name": "Director General of Police", "office_name": "DGP Office", "number": "044-28447777", "alt_number": "9445000001", "email": "dgp@tnpolice.gov.in", "type": "Official" },
+            { "id": 101, "name": "Additional DGP (Law & Order)", "office_name": "DGP Office", "number": "044-28447778", "alt_number": "9445000002", "email": "adgplo@tnpolice.gov.in", "type": "Official" }
+          ]
+        },
+        {
+          "id": "ig_range",
+          "name": "IG Range Offices",
+          "contacts": [
+            { "id": 102, "name": "IG of Police - Chennai Range", "office_name": "Chennai Range", "number": "044-28590100", "alt_number": "9445000010", "email": "igchennai@tnpolice.gov.in", "type": "Official" },
+            { "id": 103, "name": "IG of Police - Vellore Range", "office_name": "Vellore Range", "number": "0416-2234100", "alt_number": "9445000011", "email": "igvellore@tnpolice.gov.in", "type": "Official" },
+            { "id": 104, "name": "IG of Police - Salem Range", "office_name": "Salem Range", "number": "0427-2445100", "alt_number": "9445000012", "email": "igsalem@tnpolice.gov.in", "type": "Official" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pcr",
+      "name": "PCR",
+      "icon": "🚔",
+      "subcategories": [
+        {
+          "id": "pcr_chennai",
+          "name": "Chennai PCR",
+          "contacts": [
+            { "id": 200, "name": "PCR Control Room - Chennai", "office_name": "Chennai PCR", "number": "100", "alt_number": "044-28592750", "email": "pcrchennai@tnpolice.gov.in", "type": "Emergency" },
+            { "id": 201, "name": "PCR Van - North Chennai", "office_name": "North Chennai PCR", "number": "044-25340100", "alt_number": "9498100001", "email": "", "type": "Emergency" }
+          ]
+        },
+        {
+          "id": "pcr_districts",
+          "name": "District PCR Units",
+          "contacts": [
+            { "id": 202, "name": "PCR Unit - Coimbatore", "office_name": "Coimbatore PCR", "number": "0422-2302100", "alt_number": "9498100010", "email": "pcrcoimbatore@tnpolice.gov.in", "type": "Emergency" },
+            { "id": 203, "name": "PCR Unit - Madurai", "office_name": "Madurai PCR", "number": "0452-2531100", "alt_number": "9498100011", "email": "pcrmadurai@tnpolice.gov.in", "type": "Emergency" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "police_station",
+      "name": "Police Station",
+      "icon": "🏢",
+      "subcategories": [
+        {
+          "id": "chennai_stations",
+          "name": "Chennai Districts",
+          "contacts": [
+            { "id": 300, "name": "Anna Salai Police Station", "office_name": "Anna Salai PS", "number": "044-28414100", "alt_number": "9498100020", "email": "psannasalai@tnpolice.gov.in", "type": "Station" },
+            { "id": 301, "name": "Adyar Police Station", "office_name": "Adyar PS", "number": "044-24415100", "alt_number": "9498100021", "email": "psadyar@tnpolice.gov.in", "type": "Station" },
+            { "id": 302, "name": "Mylapore Police Station", "office_name": "Mylapore PS", "number": "044-24982100", "alt_number": "9498100022", "email": "psmylapore@tnpolice.gov.in", "type": "Station" }
+          ]
+        },
+        {
+          "id": "regional_stations",
+          "name": "Regional Stations",
+          "contacts": [
+            { "id": 303, "name": "RS Puram Police Station", "office_name": "RS Puram PS", "number": "0422-2544100", "alt_number": "9498100030", "email": "psrspuram@tnpolice.gov.in", "type": "Station" },
+            { "id": 304, "name": "Gandhipuram Police Station", "office_name": "Gandhipuram PS", "number": "0422-2382100", "alt_number": "9498100031", "email": "psgandhipuram@tnpolice.gov.in", "type": "Station" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire_service_officers",
+      "name": "Fire Service - Officers",
+      "icon": "🚒",
+      "subcategories": [
+        {
+          "id": "senior_officers",
+          "name": "Senior Officers",
+          "contacts": [
+            { "id": 400, "name": "Director General - Fire & Rescue Services", "office_name": "DG Office", "number": "044-28447900", "alt_number": "9445086400", "email": "dgfire@tnfb.gov.in", "type": "Officer" },
+            { "id": 401, "name": "Additional Director General", "office_name": "DG Office", "number": "044-28447901", "alt_number": "9445086401", "email": "adgfire@tnfb.gov.in", "type": "Officer" }
+          ]
+        },
+        {
+          "id": "regional_officers",
+          "name": "Regional Officers",
+          "contacts": [
+            { "id": 402, "name": "Deputy Inspector General - Chennai", "office_name": "Chennai Zone", "number": "044-25353900", "alt_number": "9445086410", "email": "digchennai@tnfb.gov.in", "type": "Officer" },
+            { "id": 403, "name": "Deputy Inspector General - Coimbatore", "office_name": "Coimbatore Zone", "number": "0422-2302900", "alt_number": "9445086411", "email": "digcoimbatore@tnfb.gov.in", "type": "Officer" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire_ftth",
+      "name": "Fire - FTTH",
+      "icon": "📡",
+      "subcategories": [
+        {
+          "id": "ftth_north",
+          "name": "FTTH - North Zone",
+          "contacts": [
+            { "id": 500, "name": "FTTH Node - Chennai", "office_name": "Chennai FTTH Hub", "number": "044-28447950", "alt_number": "9445086550", "email": "ftthchennai@tnfb.gov.in", "type": "Technical" },
+            { "id": 501, "name": "FTTH Node - Vellore", "office_name": "Vellore FTTH Hub", "number": "0416-2234950", "alt_number": "9445086551", "email": "ftthvellore@tnfb.gov.in", "type": "Technical" }
+          ]
+        },
+        {
+          "id": "ftth_south",
+          "name": "FTTH - South Zone",
+          "contacts": [
+            { "id": 502, "name": "FTTH Node - Madurai", "office_name": "Madurai FTTH Hub", "number": "0452-2531950", "alt_number": "9445086560", "email": "ftthmadurai@tnfb.gov.in", "type": "Technical" },
+            { "id": 503, "name": "FTTH Node - Coimbatore", "office_name": "Coimbatore FTTH Hub", "number": "0422-2302950", "alt_number": "9445086561", "email": "ftthcoimbatore@tnfb.gov.in", "type": "Technical" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erss_control_room",
+      "name": "ERSS Control Room",
+      "icon": "🆘",
+      "subcategories": [
+        {
+          "id": "erss_state",
+          "name": "State Level",
+          "contacts": [
+            { "id": 600, "name": "ERSS State Control Room", "office_name": "ERSS HQ", "number": "112", "alt_number": "044-28594112", "email": "erss@tn.gov.in", "type": "Emergency" },
+            { "id": 601, "name": "ERSS Operations Director", "office_name": "ERSS HQ", "number": "044-28594113", "alt_number": "9445000100", "email": "director.erss@tn.gov.in", "type": "Official" }
+          ]
+        },
+        {
+          "id": "erss_district",
+          "name": "District Control Rooms",
+          "contacts": [
+            { "id": 602, "name": "ERSS - Chennai District", "office_name": "Chennai ERSS", "number": "044-28594200", "alt_number": "9445000110", "email": "erss.chennai@tn.gov.in", "type": "Emergency" },
+            { "id": 603, "name": "ERSS - Coimbatore District", "office_name": "Coimbatore ERSS", "number": "0422-2302112", "alt_number": "9445000111", "email": "erss.coimbatore@tn.gov.in", "type": "Emergency" },
+            { "id": 604, "name": "ERSS - Madurai District", "office_name": "Madurai ERSS", "number": "0452-2531112", "alt_number": "9445000112", "email": "erss.madurai@tn.gov.in", "type": "Emergency" }
+          ]
+        }
+      ]
+    }
+  ]
+}
